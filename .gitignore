@@ -1,0 +1,8 @@
+wandb
+data
+*.out
+*.err
+__pycache__
+.claude
+CLAUDE.md
+experiments

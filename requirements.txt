@@ -1,0 +1,12 @@
+torch>=2.0
+accelerate
+einops
+discrete-continuous-embed-readout
+fire
+tqdm
+wandb
+gymnasium
+minigrid
+imageio
+pyyaml
+numpy
